@@ -1,0 +1,151 @@
+:root {
+  --main: #0d0f14;
+  --sec: rgb(0, 39, 132);
+  --blue: rgb(0, 64, 212);
+  --blue-hover: rgb(0, 64, 212);
+  --sub-card-color: rgb(181, 181, 181);
+  --navbar-color: #11131a;
+  --main-font: "Inter Tight";
+}
+body {
+  font-family: var(--main-font);
+}
+.bg-main {
+  background-color: var(--main);
+}
+p {
+  margin-bottom: 0 !important ;
+}
+.text-grey {
+  color: var(--sub-card-color);
+}
+.border-bottom-grey {
+  border-bottom: solid var(--sub-card-color) 0.5px;
+}
+/* Navbar */
+.navbar {
+  background-color: var(--navbar-color) !important;
+  z-index: 999 !important;
+}
+
+.navbar-collapse {
+  flex-grow: 0;
+}
+.navbar-collapse a {
+  color: white !important;
+}
+
+.navbar-brand {
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: white !important;
+}
+.navbar .nav-item a.nav-link {
+  color: var(--sub-card-color) !important;
+  font-weight: 100;
+}
+.navbar .nav-item a.nav-link.active-nav {
+  color: white !important;
+}
+.navbar .nav-item a.nav-link:hover {
+  color: white !important;
+}
+
+.loading-spinner-div {
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.home-page .main {
+  margin-top: 8rem !important;
+}
+.home-page .image {
+  z-index: -1;
+}
+/* Card */
+
+.game-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: white;
+}
+.game-desc {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--sub-card-color);
+}
+.game-sub {
+  font-size: 0.8rem;
+  font-weight: 200;
+  color: var(--sub-card-color);
+}
+.game-price {
+  background-color: var(--sec);
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: white;
+}
+
+.game-title-spes {
+  font-size: 2rem;
+  font-weight: 900;
+  color: white;
+}
+.game-desc-spes {
+  font-size: 1rem;
+  font-weight: 200;
+  color: white;
+  line-height: 1.9;
+}
+.game-sub-spes {
+  font-weight: 300;
+  color: var(--sub-card-color);
+}
+.game-price-spes {
+  background-color: var(--sec);
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: white;
+}
+.main .game-card {
+  transition: 0.3s;
+}
+.main .row {
+  z-index: -1;
+}
+.main .game-card:hover {
+  transform: scale(1.02);
+}
+
+.badge-spec {
+  background-color: grey;
+  border-radius: 0.2rem;
+  padding: 0.1rem 0.3rem;
+  color: white;
+}
+.category a,
+.platform a {
+  text-decoration: none;
+}
+.category,
+.platform {
+  font-size: 0.88rem;
+}
+.details {
+  letter-spacing: 1px;
+}
+.btn-yellow {
+  background-color: rgb(255, 213, 0);
+  font-size: 0.8rem;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  border-radius: 10px;
+  width: 100%;
+}
+.btn-yellow:hover {
+  background-color: rgb(255, 227, 90);
+}
+
+.exit-btn {
+  cursor: pointer;
+}
